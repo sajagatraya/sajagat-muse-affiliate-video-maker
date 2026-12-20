@@ -12,7 +12,7 @@ from affiliate import BRIEF, SIZES, compile_affiliate, read_brief
 from render import FRAMES, OUTPUT, PLAN, compile_render, image_asset
 from pathlib import Path
 
-VERSION = "2.0.1"
+VERSION = "2.1.0"
 KIT_ROOT = Path(__file__).resolve().parents[1]
 FOLDERS = [
     "00_BRIEF", "01_TIER0/SOURCES", "01_TIER0/MASTERS", "01_TIER0/CHARACTER_SHEETS",
@@ -123,7 +123,7 @@ def init_project(args) -> None:
         "kit": "SAJAGAT-AFFILIATE-VIDEO-MAKER", "kit_version": VERSION,
         "production_review_required": True,
         "project_id": pid, "title": args.title, "genre": args.genre or "unspecified",
-        "target_duration_seconds": duration, "duration_preset": args.preset or "custom",
+        "target_duration_seconds": duration, "duration_preset": args.preset or (str(int(duration)) if duration in (20, 30) else "custom"),
         "aspect_ratio": None, "resolution_target": None,
         "fps_target": args.fps, "language": None, "visual_style": args.visual_style,
         "scene_count": None, "video_generation_requested": False,
@@ -472,7 +472,7 @@ def main() -> None:
     ap=argparse.ArgumentParser(prog="sajagat",description="SAJAGAT-AFFILIATE-VIDEO-MAKER — engine pembuat ZIP naskah/storyboard/prompt; tanpa generate video.")
     sub=ap.add_subparsers(dest="command",required=True)
     p=sub.add_parser("init",help="buat struktur proyek fleksibel berdasarkan durasi")
-    p.add_argument("--project-id",required=True); p.add_argument("--title",required=True); p.add_argument("--duration",required=True,type=float)
+    p.add_argument("--project-id",required=True); p.add_argument("--title",required=True); p.add_argument("--duration",default=30,type=float,help="durasi target detik; bawaan 30 (hemat kuota generator), 20 untuk yang ringkas")
     p.add_argument("--root",default="."); p.add_argument("--genre"); p.add_argument("--preset")
     p.add_argument("--fps",default=24,type=float); p.add_argument("--visual-style",default="photorealistic")
     p.set_defaults(func=init_project)

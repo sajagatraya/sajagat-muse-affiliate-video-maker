@@ -1,4 +1,4 @@
-# Kontrak produksi SAJAGAT 2.0.1
+# Kontrak produksi SAJAGAT 2.1.0
 
 - Dua jalur produksi. Review amatir memakai gaya HP natural. Iklan
   profesional memakai arahan pencahayaan, komposisi, pembuka, demonstrasi

@@ -1,5 +1,15 @@
 # Perubahan SAJAGAT AFFILIATE VIDEO MAKER
 
+## 2.1.0
+
+- Durasi bawaan turun dari 60 detik menjadi **20–30 detik**
+  (maksimal 30; 20 untuk review ringkas) supaya hemat kuota/limit
+  generator video Muse. Adegan bawaan 4–6 potongan × ±5 detik
+  (hook, masalah/demo, manfaat, bukti, CTA).
+- `init` engine kini berdefault `--duration 30` dan preset `30`;
+  template config contoh 30 detik. Durasi lebih panjang hanya bila
+  Owner eksplisit memintanya.
+
 ## 2.0.1
 
 - Mewajibkan empat tampak seluruh badan dari kepala sampai kaki dan

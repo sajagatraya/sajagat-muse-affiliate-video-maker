@@ -11,7 +11,7 @@ import zipfile
 
 KIT = Path(__file__).resolve().parents[1]
 ENGINE = KIT / "ENGINE/sajagat.py"
-PHOTO = KIT / "EXAMPLES/TEST-FIXTURE.jpg"
+PHOTO = next((KIT / "EXAMPLES/TIMUN_MAS/TIER0").glob("*FACE*.jpg"))
 
 
 class AffiliateFlow(unittest.TestCase):

@@ -16,8 +16,8 @@ See the current HANDOFF.md for the SHA256 and recovery.
 - Baseline SAJAGAT 1.0 ZIP SHA256: `e4d78bb178788fae0cdba10a75eadf28a655d9223e16b5ede5b25d2281b6e295`.
 - 2.0 is a workflow/engine correction; old pilot, render, generator-audit and video-production stages were removed from the SAJAGAT work scope.
 
-## Visual examples
-The Timun Mas example assets were removed from this distribution to reduce ZIP size. New projects must use their own cast and product references.
+## Included Timun Mas visual example
+The five character image references are copied from WIP-006 and retained as example-only assets. The original close-up face master is the facial reference; the design sheet is secondary for costume/style/body/pose. New projects must use their own cast.
 
 ## Limits
 

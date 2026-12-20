@@ -1,4 +1,4 @@
-# Engine SAJAGAT Affiliate 2.0.1
+# Engine SAJAGAT Affiliate 2.1.0
 
 Mulai dari `python3 ENGINE/sajagat.py --help`. Lihat
 [perintah](../WORKFLOW/ENGINE_USAGE.md) dan [alur](../WORKFLOW/AFFILIATE.md).

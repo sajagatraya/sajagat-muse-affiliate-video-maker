@@ -9,6 +9,13 @@ atau landscape 1920×1080. Pilihan `speech` adalah `silent`, `on_camera`,
 `narration`, atau `both`. Narasi selalu Bahasa Indonesia. Untuk dialog
 gunakan bahasa yang diminta Owner.
 
+**Durasi bawaan 20–30 detik, maksimal 30** — paket ini memakai
+generator video Muse, jadi durasi langsung memakan kuota limit
+harian. Bila Owner tidak menyebut durasi, buat target 30 detik
+(4–6 adegan × ±5 detik: hook, masalah/demo, manfaat, bukti, CTA)
+atau 20 detik untuk review ringkas. Lebih dari 30 detik hanya bila
+Owner eksplisit meminta. Lihat [DURATION_PLANNING.md](DURATION_PLANNING.md).
+
 Tulis naskah dengan aksi, manfaat produk yang bisa dibuktikan dan CTA
 jika diminta. Untuk karakter, buat potret dan satu lembar per karakter berisi empat tampak badan kepala sampai
 kaki, empat tampak dekat kepala, serta aksesori dan ekspresi yang dipakai. Untuk produk tanpa karakter, tunjukkan

@@ -1,9 +1,16 @@
-# SAJAGAT Affiliate Video Maker 2.0.1
+# SAJAGAT Affiliate Video Maker 2.1.0
 
 Buka [alur produksi](WORKFLOW/AFFILIATE.md), [kontrak](PRODUCTION_CONTRACT.md)
 dan [handoff](HANDOFF.md). CLI ada di `ENGINE/sajagat.py`.
 
-1. Konfirmasi produk, format, jalur review amatir atau iklan profesional,
+0. **Durasi bawaan 20–30 detik — hemat kuota generator.** Paket ini
+   merender lewat generator video Muse, jadi durasi = kuota limit
+   harian yang terpakai. Bila Owner tidak menyebut durasi, targetnya
+   **30 detik maksimal** (4–6 adegan/potongan render × ±5 detik:
+   hook, masalah/demo, manfaat, bukti, CTA) atau **20 detik** untuk
+   yang ringkas. Jangan membuat bawaan 60 detik/1 menit. Durasi lebih
+   panjang hanya bila Owner eksplisit memintanya.
+1. Konfirmasi produk, format, durasi (bawaan 20–30 detik di atas), format, jalur review amatir atau iklan profesional,
    dialog, narasi dan musik. Susun naskah. Buat lembar karakter lebih dulu
    jika ada karakter. Buat satu PNG per karakter berisi empat tampak
    seluruh badan dari puncak kepala sampai telapak kaki dan empat tampak

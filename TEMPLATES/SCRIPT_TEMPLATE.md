@@ -18,3 +18,5 @@
 **Akhir adegan:** semua kalimat selesai; tidak ada kata terpotong.
 
 Tambahkan bagian untuk seluruh adegan hingga durasi target terpenuhi.
+Durasi target bawaan 20–30 detik (4–6 adegan × ±5 detik) demi hemat
+kuota generator; lebih panjang hanya atas permintaan eksplisit Owner.

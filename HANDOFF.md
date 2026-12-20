@@ -1,4 +1,4 @@
-# SAJAGAT Affiliate Video Maker 2.0.1
+# SAJAGAT Affiliate Video Maker 2.1.0
 
 Masuk dari `AGENTS.md`. Paket ini memuat governance dan engine.
 
