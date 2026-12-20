@@ -1,0 +1,17 @@
+Buat satu gambar terpisah untuk setiap panel dari sheet-plan.
+Gunakan potret yang sama untuk mempertahankan identitas, umur, bentuk
+wajah, warna kulit, rambut, proporsi, pakaian dan aksesori.
+
+- Badan depan, kiri, kanan dan belakang. Tampilkan tubuh utuh dari puncak
+  kepala sampai telapak kaki, termasuk kedua kaki dan sepatu jika dipakai.
+- Kepala depan, kiri, kanan dan belakang. Ambil close-up seluruh kepala
+  dan rambut hingga pangkal leher, tanpa seluruh badan.
+- Gunakan sisi kiri dan kanan dari sudut karakter. Tampak belakang
+  memperlihatkan belakang badan atau belakang kepala.
+- Tambahkan detail aksesori yang dipakai serta ciri dan barang yang
+  melekat pada karakter. Tambahkan hanya ekspresi dan pose yang dipakai
+  dalam naskah atau video. Gunakan foto produk asli bila produk dikenakan.
+
+Simpan setiap masukan sesuai path sheet-plan. Rakit dengan sheet-build
+menjadi satu PNG untuk setiap karakter. Periksa framing dan konsistensi
+seluruh panel sebelum menunjukkan lembar kepada Owner.

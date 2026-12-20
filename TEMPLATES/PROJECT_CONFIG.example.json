@@ -1,0 +1,18 @@
+{
+  "kit": "SAJAGAT-AFFILIATE-VIDEO-MAKER",
+  "kit_version": "2.0.1",
+  "production_review_required": true,
+  "project_id": "CERITA-001",
+  "title": "Judul Cerita",
+  "genre": "short-film",
+  "target_duration_seconds": 60,
+  "duration_preset": "60",
+  "aspect_ratio": null,
+  "resolution_target": null,
+  "fps_target": 24,
+  "language": null,
+  "visual_style": "cinematic photorealistic",
+  "scene_count": null,
+  "video_generation_requested": false,
+  "purpose": "SCRIPT_AND_VIDEO_PROMPT_PACKAGE_ONLY"
+}

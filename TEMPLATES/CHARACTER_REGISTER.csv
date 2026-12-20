@@ -1,0 +1,2 @@
+character_id,name,role,identity_source,master_image,character_sheet,wardrobe_lock,signature_traits,voice_profile,sha256_master,sha256_sheet,sha256_source
+CHAR_001,,,,01_TIER0/MASTERS/CHAR_001_MASTER.png,01_TIER0/CHARACTER_SHEETS/CHAR_001_SHEET.png,,,,,,

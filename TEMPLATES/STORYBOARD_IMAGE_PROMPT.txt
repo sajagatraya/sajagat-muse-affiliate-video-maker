@@ -1,0 +1,13 @@
+{{SCENE_ID}} — STORYBOARD IMAGE / KEYFRAME
+
+Create one clear storyboard image for this scene. Use the approved Tier-0 character master and character sheet references for every visible principal character. Preserve exact faces, body proportions, costume, hairstyle, signature accessories and props.
+
+SCENE PURPOSE / BEAT: <<FILL>>
+LOCATION / TIME / WEATHER: <<FILL>>
+VISIBLE CHARACTER IDS: <<FILL>>
+KEY ACTION / POSE: <<FILL>>
+CAMERA / COMPOSITION / SCREEN DIRECTION: <<FILL>>
+LIGHT / COLOR / ATMOSPHERE: <<FILL>>
+PROPS / SPATIAL RELATIONSHIPS: <<FILL>>
+
+The image must depict only this scene's intended moment. Do not invent new characters, costume changes, props, text or events. This is a storyboard deliverable, not a video test.

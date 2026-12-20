@@ -1,0 +1,16 @@
+{{PREVIOUS_SCENE}} → {{NEXT_SCENE}} — EDITORIAL TRANSITION DIRECTION
+
+Plan the cut and the next approved first frame.
+
+PREVIOUS SCENE END STATE: <<FILL>>
+NEXT SCENE START STATE: <<FILL>>
+CHARACTER IDENTITY / FACE / WARDROBE / VOICE TO PRESERVE: <<FILL>>
+POSITIONS / FACING / GAZE / SCREEN DIRECTION: <<FILL>>
+PROPS / HAND OCCUPANCY: <<FILL>>
+LOCATION / LIGHT / WEATHER / TIME: <<FILL>>
+WHAT MUST REMAIN UNCHANGED: <<FILL>>
+WHAT CHANGES AND WHY: <<FILL>>
+CAMERA / EDIT TRANSITION: <<FILL>>
+DIALOGUE HANDOFF: prior speaker finishes the entire line and closes mouth before next speaker starts; all non-speakers keep mouths closed.
+AUDIO BRIDGE: <<FILL or NONE>>
+No unexplained position jumps, identity drift, costume change, prop teleport, axis flip or mouth movement by a non-speaker.

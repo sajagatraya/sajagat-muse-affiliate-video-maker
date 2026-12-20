@@ -1,0 +1,23 @@
+{{SCENE_ID}} — EDITORIAL SCENE DIRECTION
+
+Use next-video to obtain the allowed prompt and opening image after Owner review.
+For character dialogue, plan one speaker-only face close-up per speaking turn.
+Generate the visible performance and exact line together in native Muse Video.
+Use reaction or group shots between speaking turns. Do not dub character dialogue.
+
+Use only the listed approved Tier-0 reference images for all visible principal characters. Preserve each face, apparent age, skin tone, body silhouette, hairstyle, costume, accessories and voice identity.
+
+LOCATION / TIME / WEATHER: <<FILL>>
+SHOT / LENS / CAMERA MOVEMENT: <<FILL>>
+BLOCKING / SCREEN DIRECTION: <<FILL>>
+ACTION BEATS WITH TIMING: <<FILL>>
+FACIAL / BODY ACTING: <<FILL>>
+DIALOGUE (exact wording, speaker ID, time window): <<FILL or NONE>>
+MOUTH GOVERNANCE: only the named speaker moves lips/jaw. Every other visible character keeps lips closed and jaw still. No silent mouthing or false second speaker.
+DIALOGUE END: complete every final word before cut; speaker closes mouth; leave a short visual hold.
+AUDIO: voice, music, SFX and ambience: <<FILL>>
+PROPS / HAND OCCUPANCY: <<FILL>>
+START STATE: <<FILL>>
+END STATE: <<FILL>>
+CONTINUITY: <<FILL>>
+NEGATIVE CONSTRAINTS: no identity drift, no costume/prop drift, no extra speaker, no mouth movement by non-speakers, no clipped dialogue, no unrequested text/subtitles/logos.

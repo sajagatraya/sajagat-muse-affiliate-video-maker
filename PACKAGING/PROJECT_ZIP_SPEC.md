@@ -1,0 +1,29 @@
+# Output project ZIP structure
+
+PROJECT_ID/
+  AGENTS.md
+  PROJECT_CONFIG.json
+  PRODUCTION_CONTRACT.md
+  HANDOFF.md
+  00_BRIEF/AFFILIATE_BRIEF.json
+  00_BRIEF/PRODUCT/
+  00_BRIEF/CREATIVE_BRIEF.md
+  00_BRIEF/SCRIPT.md
+  01_TIER0/SOURCES/
+  01_TIER0/MASTERS/
+  01_TIER0/CHARACTER_SHEETS/
+  01_TIER0/CHARACTER_BIBLE.md
+  01_TIER0/CHARACTER_REGISTER.csv
+  02_STORYBOARD/SCENE_TIMELINE.csv
+  02_STORYBOARD/IMAGES/SC001.png ...
+  02_STORYBOARD/SCENES/SC001.md ...
+  03_PROMPTS/START_FRAMES/SC001.png ...
+  03_PROMPTS/RENDER_PLAN.json
+  03_PROMPTS/RENDER/GUIDE.md
+  03_PROMPTS/SCENES/SC001.txt ...
+  03_PROMPTS/TRANSITIONS/SC001_TO_SC002.txt ...
+  04_DIALOGUE/DIALOGUE_LEDGER.csv
+  05_CONTINUITY/CONTINUITY_LEDGER.csv
+  SHA256SUMS.txt
+
+The blueprint ZIP excludes production media and approval state. The separate first-video review ZIP contains the clip and comparison images. In production mode use next-video for approved render inputs.

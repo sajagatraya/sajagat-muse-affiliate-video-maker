@@ -1,0 +1,210 @@
+{
+  "scenes": [
+    [
+      "SC001",
+      "SC002"
+    ],
+    [
+      "SC003"
+    ]
+  ],
+  "boards": {
+    "SC001": {
+      "CHAR_001": {
+        "match": true,
+        "face": "<<FILL>>",
+        "wardrobe": "<<FILL>>",
+        "position": "<<FILL>>",
+        "speaker_closeup": true
+      }
+    },
+    "SC002": {
+      "CHAR_002": {
+        "match": true,
+        "face": "<<FILL>>",
+        "wardrobe": "<<FILL>>",
+        "position": "<<FILL>>",
+        "speaker_closeup": true
+      }
+    },
+    "SC003": {}
+  },
+  "first_video": {
+    "SC001": {
+      "storyboard": "<<FILL>>",
+      "mouth": "<<FILL>>",
+      "characters": {
+        "CHAR_001": {
+          "match": true,
+          "face": "<<FILL>>",
+          "wardrobe": "<<FILL>>",
+          "mouth": "<<FILL>>"
+        }
+      }
+    },
+    "SC002": {
+      "storyboard": "<<FILL>>",
+      "mouth": "<<FILL>>",
+      "characters": {
+        "CHAR_002": {
+          "match": true,
+          "face": "<<FILL>>",
+          "wardrobe": "<<FILL>>",
+          "mouth": "<<FILL>>"
+        }
+      }
+    }
+  },
+  "product_boards": {
+    "SC001": {
+      "match": true,
+      "note": "<<FILL>>"
+    },
+    "SC002": {
+      "match": true,
+      "note": "<<FILL>>"
+    },
+    "SC003": {
+      "match": true,
+      "note": "<<FILL>>"
+    }
+  },
+  "product_first_video": {
+    "SC001": {
+      "match": true,
+      "note": "<<FILL>>"
+    },
+    "SC002": {
+      "match": true,
+      "note": "<<FILL>>"
+    }
+  },
+  "videoboard": {
+    "SC001": {
+      "camera": "<<FILL>>",
+      "overlay": "NONE",
+      "audio": "NONE"
+    },
+    "SC002": {
+      "camera": "<<FILL>>",
+      "overlay": "NONE",
+      "audio": "NONE"
+    },
+    "SC003": {
+      "camera": "<<FILL>>",
+      "overlay": "NONE",
+      "audio": "NONE"
+    }
+  },
+  "muse_renders": {
+    "SC001": {
+      "generator": "MUSE_VIDEO",
+      "audio_source": "NATIVE_ORIGINAL",
+      "job_ref": "<<FILL>>",
+      "source_sha256": "<<FILL>>",
+      "speaker_id": "CHAR_001",
+      "heard_text": "<<FILL>>",
+      "speaker_closeup": true,
+      "lip_sync": true,
+      "mouth_still_outside_dialogue": true,
+      "image_sha256": "<<FILL>>",
+      "native_image_to_video": true,
+      "motion_verified": true,
+      "music_absent": true,
+      "speaker_visible": true
+    },
+    "SC002": {
+      "generator": "MUSE_VIDEO",
+      "audio_source": "NATIVE_ORIGINAL",
+      "job_ref": "<<FILL>>",
+      "source_sha256": "<<FILL>>",
+      "speaker_id": "CHAR_002",
+      "heard_text": "<<FILL>>",
+      "speaker_closeup": true,
+      "lip_sync": true,
+      "mouth_still_outside_dialogue": true,
+      "image_sha256": "<<FILL>>",
+      "native_image_to_video": true,
+      "motion_verified": true,
+      "music_absent": true,
+      "speaker_visible": true
+    },
+    "SC003": {
+      "generator": "MUSE_VIDEO",
+      "job_ref": "<<FILL>>",
+      "source_sha256": "<<FILL>>",
+      "audio_source": "NATIVE_ORIGINAL",
+      "speaker_id": "NARRATOR",
+      "heard_text": "<<FILL>>",
+      "narrator_offscreen": true,
+      "image_sha256": "<<FILL>>",
+      "native_image_to_video": true,
+      "motion_verified": true,
+      "music_absent": true,
+      "indonesian_narration": true,
+      "professional_voice": true
+    }
+  },
+  "professional_first_video": {
+    "match": true,
+    "lighting": "<<FILL>>",
+    "framing": "<<FILL>>",
+    "pacing": "<<FILL>>",
+    "audio": "<<FILL>>"
+  },
+  "scene_panels": {
+    "1": [
+      {
+        "path": "02_STORYBOARD/PANELS/A1-1.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A1-2.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A1-3.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A1-4.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A1-5.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A1-6.png",
+        "note": "<<FILL>>"
+      }
+    ],
+    "2": [
+      {
+        "path": "02_STORYBOARD/PANELS/A2-1.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A2-2.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A2-3.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A2-4.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A2-5.png",
+        "note": "<<FILL>>"
+      },
+      {
+        "path": "02_STORYBOARD/PANELS/A2-6.png",
+        "note": "<<FILL>>"
+      }
+    ]
+  },
+  "scene_references": {}
+}
